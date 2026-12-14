@@ -5592,9 +5592,9 @@ do
 		state.disconnect = true
 
 		if cfg.misc.autorejoin2 then
-			task.wait(3)
-			TeleportService:TeleportCancel()
-			TeleportService:Teleport(game.PlaceId, localPlayer)
+    			task.wait(3)
+ 			TeleportService:TeleportCancel()
+    			TeleportService:TeleportToPlaceInstance(game.PlaceId, game.JobId, localPlayer)
 		end
 	end))
 
@@ -66901,9 +66901,7 @@ more accurate dodging]],
 						now = os.clock()
 						rejoinSwitch.Set(false)
 
-						ui.Notify("Auto Rejoin", [[If you join a vip from a link you will rejoin a
-public server.
-Are you sure you want to enable it?]])
+						ui.Notify("Auto Rejoin", [[You will join on this server again]])
 					end
 				end, "misc", "autorejoin2", { Tooltip = "You need to have atlas in your\nautoexec folder" })
 
