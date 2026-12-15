@@ -66901,7 +66901,7 @@ more accurate dodging]],
 						now = os.clock()
 						rejoinSwitch.Set(false)
 
-						ui.Notify("Auto Rejoin", [[You will join on this server again]])
+						ui.Notify("Auto Rejoin", "[[You will join on this server again]]")
 					end
 				end, "misc", "autorejoin2", { Tooltip = "You need to have atlas in your\nautoexec folder" })
 
